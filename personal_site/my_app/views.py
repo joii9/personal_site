@@ -5,5 +5,6 @@ from django.template import loader
 # Create your views here.
 
 def home(request):
+    context= {"name": "Joel Carbajal Muñoz"}
     template= loader.get_template("test_HTML.html")
-    return HttpResponse(template.render())
+    return HttpResponse(template.render(context))
