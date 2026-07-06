@@ -6,5 +6,5 @@ from django.template import loader
 
 def home(request):
     context= {"name": "Joel Carbajal Muñoz"}
-    template= loader.get_template("test_HTML.html")
+    template= loader.get_template("home.html")
     return HttpResponse(template.render(context))
