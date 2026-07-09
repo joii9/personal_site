@@ -6,8 +6,8 @@ from django.template import loader
 
 def home(request):
     context= {"name": "Joel Carbajal Muñoz"}
-    template= loader.get_template("home.html")
-    return HttpResponse(template.render(context))
+    #template= loader.get_template("home.html")
+    return render(request, "home.html", context)
 
 def about_me(request):
     context= {"name": "Joel Carbajal Muñoz"}
