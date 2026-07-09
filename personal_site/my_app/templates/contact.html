@@ -1,0 +1,16 @@
+{% extends "base_template.html" %}
+{% block content %}
+
+	<p style="font-size:28px;">Contact me</p>
+
+    {% load static %}
+    <a href="https://t.me/joii9" target="_blank">
+        <img src="{% static 'tme_qr.jpg' %}" alt="Mi imagen de box" width="150px">
+    </a>
+    <br>
+
+    {% for i in contact %}
+        {{ i }}<br>
+    {% endfor %}
+
+{% endblock %}
