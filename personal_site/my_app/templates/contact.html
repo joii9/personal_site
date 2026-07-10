@@ -7,10 +7,11 @@
     <a href="https://t.me/joii9" target="_blank">
         <img src="{% static 'tme_qr.jpg' %}" alt="Mi imagen de box" width="150px">
     </a>
-    <br>
-
+    <br><br>
+    <a href="https://t.me/joii9" style="color:red"> telegram: @joii9</a><br>
     {% for i in contact %}
         {{ i }}<br>
     {% endfor %}
-
+    <br>
+    <a href="{% url 'home' %}" style="color:red"> Go home</a>
 {% endblock %}
