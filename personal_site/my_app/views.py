@@ -21,7 +21,7 @@ def hobbies(request):
     even could be a walk outside. Next I listed some of the most important for me.
     """
     boxing_introduction= """
-    Lastly I have been practice boxing for two years and it is the best decision of my life. I feel great with me in all aspects of my
+    Lastly I have been practicing boxing for two years and it has been the best decision of my life. I feel great with myself in all aspects of my
     life for instance:"""
     context= {"name": "Joel Carbajal Muñoz", "hobbies_introduction": hobbies_introduction, "boxing_introduction": boxing_introduction}
     #template=loader.get_template("hobbies.html")
