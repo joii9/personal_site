@@ -1,4 +1,5 @@
 from django.shortcuts import render
+from django.http import Http404
 #from django.http import HttpResponse
 #from django.template import loader
 
@@ -27,12 +28,14 @@ def hobbies(request):
     #template=loader.get_template("hobbies.html")
     return render(request, "hobbies.html", context)
 
+def projects(request):
+  raise Http404()
 
-contacts=["joel.cm@outlook.com",
-          "+52 56 56 86 58 80"
-]
 
 def contact(request):
+    contacts=["joel.cm@outlook.com",
+          "+52 56 56 86 58 80"
+          ]
     context= {"name": "Joel Carbajal Muñoz", "contact": contacts}
     #template=loader.get_template("hobbies.html")
     return render(request, "contact.html", context)
