@@ -29,7 +29,26 @@ def hobbies(request):
     return render(request, "hobbies.html", context)
 
 def projects(request):
-  raise Http404()
+  projects_intro1="""
+  I have worked in many projects and I have generated
+  """
+  projects_intro2="""
+  with my important notes about those projects and even I am going to share with you some of the most important projects in this page. 
+  Including this web page that was developed with Django framework.   
+  """
+  info_projects=[
+["regex", "https://github.com/joii9/regex/blob/main/ex%20Regex.ipynb"], 
+["lists", "https://github.com/joii9/lists/blob/main/LISTAS.ipynb"], 
+["watchdog", "https://github.com/joii9/watchdog/blob/main/watchdog.ipynb"], 
+["pandas", "https://github.com/joii9/pandas"], 
+["messaging_two_hosts", "https://github.com/joii9/messaging_two_hosts"],
+["cal_files", "https://github.com/joii9/cal_files"],
+["Learning_VB", "https://github.com/joii9/Learning_VB"],
+["tracking_satellites", "https://github.com/joii9/tracking_satellites"]
+]
+  context= {"name": "Joel Carbajal Muñoz", "projects_intro1": projects_intro1, "projects_intro2": projects_intro2, 
+  "info_projects": info_projects}
+  return render(request, "projects.html", context)
 
 
 def contact(request):
