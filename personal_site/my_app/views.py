@@ -44,7 +44,18 @@ def projects(request):
 ["messaging_two_hosts", "https://github.com/joii9/messaging_two_hosts"],
 ["cal_files", "https://github.com/joii9/cal_files"],
 ["Learning_VB", "https://github.com/joii9/Learning_VB"],
-["tracking_satellites", "https://github.com/joii9/tracking_satellites"]
+["tracking_satellites", "https://github.com/joii9/tracking_satellites"],
+["Object-Oriented_Programming", "https://github.com/joii9/Object-Oriented-Programming"],
+["pyqt", "https://github.com/joii9/pyqt"],
+["logs_generator", "https://github.com/joii9/logs_generator"],
+["script_izengcds1", "https://github.com/joii9/script_izengcds1"],
+["GUI_bita", "https://github.com/joii9/GUI_bita"],
+["Nave_Espacial", "https://github.com/joii9/Nave_Espacial"],
+["Django", "https://github.com/joii9/Django"],
+["SQL", "https://github.com/joii9/SQL/blob/main/SQL.ipynb"],
+["HTML", "https://github.com/joii9/HTML"],
+["automated_fill", "https://github.com/joii9/automated_fill"],
+["git_practiced", "https://github.com/joii9/git_practice"]
 ]
   context= {"name": "Joel Carbajal Muñoz", "projects_intro1": projects_intro1, "projects_intro2": projects_intro2, 
   "info_projects": info_projects}
