@@ -17,6 +17,7 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from my_app import views
+from my_app.views import ProjectList
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -24,5 +25,5 @@ urlpatterns = [
     path('about_me', views.about_me, name='about_me'),
     path('hobbies', views.hobbies, name='hobbies'),
     path('contact', views.contact, name='contact'),
-    path('projects', views.projects, name='projects')
+    path('projects', ProjectList.as_view(), name='projects')
 ]
