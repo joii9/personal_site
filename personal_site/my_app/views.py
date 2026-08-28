@@ -39,5 +39,4 @@ def contact(request):
           "+52 56 56 86 58 80"
           ]
     context= {"contact": contacts}
-    #template=loader.get_template("hobbies.html")
     return render(request, "contact.html", context)

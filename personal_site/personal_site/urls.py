@@ -21,9 +21,9 @@ from my_app.views import ProjectList
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('home', views.home, name='home'),
-    path('about_me', views.about_me, name='about_me'),
-    path('hobbies', views.hobbies, name='hobbies'),
-    path('contact', views.contact, name='contact'),
-    path('projects', ProjectList.as_view(), name='projects')
+    path('home/', views.home, name='home'),
+    path('about_me/', views.about_me, name='about_me'),
+    path('hobbies/', views.hobbies, name='hobbies'),
+    path('contact/', views.contact, name='contact'),
+    path('projects/', ProjectList.as_view(), name='projects')
 ]
