@@ -25,5 +25,6 @@ urlpatterns = [
     path('about_me/', views.about_me, name='about_me'),
     path('hobbies/', views.hobbies, name='hobbies'),
     path('contact/', views.contact, name='contact'),
-    path('projects/', ProjectList.as_view(), name='projects')
+    path('projects/', ProjectList.as_view(), name='projects'),
+    path('new_project', views.new_project, name='new_project')
 ]

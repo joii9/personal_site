@@ -34,6 +34,9 @@ class ProjectList(ListView):
     template_name="my_app/projects.html"
     context_object_name='projects'
 
+def new_project(request):
+    return render(request, "new_project.html")
+
 def contact(request):
     contacts=["joel.cm@outlook.com",
           "+52 56 56 86 58 80"
