@@ -4,6 +4,7 @@ from django.shortcuts import render
 from django.http import Http404
 from .models import Project
 from django.views.generic import ListView
+from django.views.generic.edit import CreateView, UpdateView, DeleteView
 
 #from .models import YourActivityModel
 #from django.http import HttpResponse
@@ -34,8 +35,13 @@ class ProjectList(ListView):
     template_name="my_app/projects.html"
     context_object_name='projects'
 
-def new_project(request):
-    return render(request, "new_project.html")
+class ProjectCreate(CreateView):
+    model= Project
+    template_name="my_app/new_project.html"
+    fields= ["name", "link"]
+
+#def new_project(request):
+#    return render(request, "new_project.html")
 
 def contact(request):
     contacts=["joel.cm@outlook.com",

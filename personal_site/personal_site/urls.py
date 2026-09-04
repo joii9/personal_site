@@ -16,8 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+#from . import views
 from my_app import views
-from my_app.views import ProjectList
+#from my_app.views import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -25,6 +26,6 @@ urlpatterns = [
     path('about_me/', views.about_me, name='about_me'),
     path('hobbies/', views.hobbies, name='hobbies'),
     path('contact/', views.contact, name='contact'),
-    path('projects/', ProjectList.as_view(), name='projects'),
-    path('new_project', views.new_project, name='new_project')
+    path('projects/', views.ProjectList.as_view(), name='projects'),
+    path('projects/new_project', views.ProjectCreate.as_view(), name='new_project')
 ]
