@@ -3,6 +3,7 @@ import requests
 from django.shortcuts import render
 from django.http import Http404
 from .models import Project
+from .forms import ProjectCreateForm
 from django.views.generic import ListView
 from django.views.generic.edit import CreateView, UpdateView, DeleteView
 
@@ -38,10 +39,14 @@ class ProjectList(ListView):
 class ProjectCreate(CreateView):
     model= Project
     template_name="my_app/new_project.html"
-    fields= ["name", "link"]
-
-#def new_project(request):
-#    return render(request, "new_project.html")
+    form_class= ProjectCreateForm
+    #def ProjectCreate(request):
+    #    if request.method == "POST":
+    #        newProject= Project()
+    #        newProject.name=request.POST["name"]
+    #        newProject.link=request.POST["link"]
+    #        newProject.save()
+    #    return render(request, "my_app/projects.html")
 
 def contact(request):
     contacts=["joel.cm@outlook.com",

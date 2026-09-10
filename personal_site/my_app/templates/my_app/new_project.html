@@ -1,16 +1,18 @@
 {% extends "base_template.html" %}
 {% block content %}
 
-<form action="" method="POST"> 
-  <label name="LabelField" for="InputField"> Project name: &nbsp;</label>
-  <input id="InputField" name="InputField"/>
+<form method="POST"> 
+  {% csrf_token %}
+  <label for="name"> Project name: &nbsp;</label>
+  <input type="text" id="name" name="name" required/>
   <br>
   <br>
-  <label name="LabelField" for="InputField">Link project: &ensp;</label>
-  <input id="InputField" name="InputField"/>
+  <label for="link">Link project: &ensp;</label>
+  <input type="text" id="link" name="link"/>
   <br>
   <br>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+  <input type="submit" value="Add"/>
 </form>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<input type="submit" value="Add"/>
 
 {% endblock %}

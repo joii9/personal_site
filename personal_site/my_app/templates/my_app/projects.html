@@ -33,7 +33,7 @@
                 {% elif "/Learning_VB" in project.link %}
                     <a href= "{{ project.link }}"  style="color:green" target="_blank">Visual Basic</a>
             </td>
-                {% elif "/pyqt" in project.link %}
+                {% elif "/pyqt" in project.link or ".py" in project.link %}
                     <a href= "{{ project.link }}"  style="color:#206799" target="_blank">Python</a>
             </td>
                 {% elif "/logs_generator" in project.link %}
